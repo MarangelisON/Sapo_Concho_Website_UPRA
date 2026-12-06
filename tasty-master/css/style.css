@@ -181,7 +181,54 @@ li
   transform: rotateY(180deg);
   border-radius: 15px;
 }
+/******************* Encuentro 2 *************************/
+#enc2title{
+  margin-bottom: 2em;
+}
 
+#enc2sub-title{
+  text-align: center;
+}
+
+#enc2foto{
+  width: 700px;
+  height: auto;
+  border-radius: 10px;
+}
+#realConcho{
+  color: var(--white);
+}
+#transicion2{
+  margin-top: 10em;
+  margin-bottom: 10em;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2em;
+}
+#imgtransicion2-3{
+  width: 800px;
+  border-radius: 10px;
+  margin-bottom: 10em;
+  margin-left: 3em;
+}
+
+#textosTrans2{
+  padding-bottom: 5em;
+}
+
+#txtTrans2{
+  color: white;
+  font-size: 300%;
+  text-align: center;
+}
+
+#subtxtTrans2{
+  color:white;
+  text-align: center;
+
+}
 /******************* Encuentro 5 *************************/
 .fh5coo-featured-menu .fh5coo-heading, #fh5co-gallery .fh5coo-heading, #fh5co-reservation-form .fh5coo-heading {
     margin-bottom: 50px;
@@ -201,7 +248,6 @@ li
   .fh5coo-featured-menu .fh5co-item, #fh5co-gallery .fh5co-item, #fh5co-reservation-form .fh5co-item {
     float: left;
     width: 100%;
-    background-color: #fff;
   }
   .fh5coo-featured-menu .fh5co-item.margin_top, #fh5co-gallery .fh5co-item.margin_top, #fh5co-reservation-form .fh5co-item.margin_top {
     margin-top: 150px;
