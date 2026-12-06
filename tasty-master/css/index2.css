@@ -1,0 +1,63 @@
+:root
+{
+  --white: rgb(255, 255, 255);
+}
+
+.fh5coo-featured-menu .fh5coo-heading, #fh5co-gallery .fh5coo-heading, #fh5co-reservation-form .fh5coo-heading {
+    margin-bottom: 50px;
+  }
+  @media screen and (max-width: 768px) {
+    #fh5coo-featured-menu .fh5coo-heading, #fh5co-gallery .fh5coo-heading, #fh5co-reservation-form .fh5coo-heading {
+      margin-bottom: 50px;
+    }
+  }
+  #fh5coo-featured-menu .fh5coo-heading h2, #fh5co-gallery .fh5coo-heading h2, #fh5co-reservation-form .fh5coo-heading h2 {
+    color: #fff;
+  }
+  .fh5coo-featured-menu .fh5co-item-wrap, #fh5co-gallery .fh5co-item-wrap, #fh5co-reservation-form .fh5co-item-wrap {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .fh5coo-featured-menu .fh5co-item, #fh5co-gallery .fh5co-item, #fh5co-reservation-form .fh5co-item {
+    float: left;
+    width: 100%;
+    backround: #fff;
+  }
+  .fh5coo-featured-menu .fh5co-item.margin_top, #fh5co-gallery .fh5co-item.margin_top, #fh5co-reservation-form .fh5co-item.margin_top {
+    margin-top: 150px;
+  }
+  @media screen and (max-width: 480px) {
+    #fh5coo-featured-menu .fh5co-item.margin_top, #fh5co-gallery .fh5co-item.margin_top, #fh5co-reservation-form .fh5co-item.margin_top {
+      margin-top: 0;
+    }
+  }
+  .fh5coo-featured-menu .fh5co-item h3, #fh5co-gallery .fh5co-item h3, #fh5co-reservation-form .fh5co-item h3 {
+    margin-bottom: 0px;
+    color: #fff;
+  }
+  .fh5coo-featured-menu .fh5co-item .fh5co-price, #fh5co-gallery .fh5co-item .fh5co-price, #fh5co-reservation-form .fh5co-item .fh5co-price {
+    font-style: 20px;
+    color: #fee856;
+    margin-bottom: 20px;
+    font-size: 30px;
+    display: block;
+  }
+  .fh5coo-featured-menu .fh5co-item img, #fh5co-gallery .fh5co-item img, #fh5co-reservation-form .fh5co-item img {
+    margin-bottom: 30px;
+  }
+
+  .enc5img-titulos{
+    padding-bottom: 1em;
+  }
+
+  p{
+    font-size: 140%;
+  }
+
+.pregTransicion{
+    color: var(--white);
+    text-align: center;
+    font-size: 300%;
+    margin-top: 10em;
+    margin-bottom: 9em;
+}
