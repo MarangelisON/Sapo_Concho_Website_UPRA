@@ -321,6 +321,13 @@ li
   }
 }
 /******************* Encuentro 2 *************************/
+
+#enc2
+{
+  margin-left: 5em;
+  margin-right: 5em;
+}
+
 #enc2title{
   margin-bottom: 2em;
   margin-top: 5em;
@@ -334,6 +341,7 @@ li
   width: 700px;
   height: auto;
   border-radius: 10px;
+  border: 4px solid var(--white);
 }
 #realConcho{
   color: var(--white);
@@ -346,6 +354,8 @@ li
   align-items: center;
   justify-content: center;
   gap: 2em;
+  margin-left: 3em;
+  margin-right: 5em;
 }
 #imgtransicion2-3{
   width: 800px;
@@ -489,6 +499,23 @@ details > p {
   grid-row: 10;
   grid-column: 2;
   margin-left: 3em;
+}
+
+.margin_enc3
+{
+  margin-left: 3em;
+  margin-right: 5em;
+}
+
+.margin_enc4
+{
+  margin-left: -.5em;
+  
+}
+
+.margin_top
+{
+  margin-top: 3em;
 }
 
 /******************* Encuentro 5 *************************/
