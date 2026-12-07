@@ -53,7 +53,7 @@ p, li
   margin-bottom: 30px;
   font-style: 18px;
   font-size: 140%;
-  color: var(--white);
+  color: var(--white) !important;
 }
 
 #home_intro_p
@@ -135,7 +135,6 @@ p, li
 
 #video1
 {
-  margin-left: 80%;
   border: 6px solid var(--white);
   background-color: var(--white);
 }
@@ -143,10 +142,79 @@ p, li
 {
   #video1
 {
-  margin-left: 9%;
   border: 2px solid var(--white);
 }
 }
+
+#concho_name
+{
+  font-size: 330%;
+}
+
+.flecha-linea {
+  position: relative;
+  display: inline-block;
+  width: 23px;
+  height: 7px;
+  background-color: currentColor;
+  vertical-align: middle;
+}
+
+.flecha-linea::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 17px;
+  height: 17px;
+  border-top: 6px solid currentColor;
+  border-right: 6px solid currentColor;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.grid_enc1
+{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 1fr;
+  gap: 16px;
+  margin-right: 2%;
+}
+
+
+.grid-item1 {
+  grid-column: 1;
+  grid-row: 1;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  margin: auto;
+  
+  p
+  {
+    margin: 1em;
+  }
+}
+.grid-item2 {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  margin: auto;
+  
+  p
+  {
+    margin: 1em;
+  }
+}
+
+#h2_home
+{
+  margin-top: .5em;
+  margin-bottom: 1.5em;
+}
+
 
 /************* Flip Card Template **************/
 /* The flip card container - set the width and height to whatever you want. We have added the border property to demonstrate that the flip itself goes out of the box on hover (remove perspective if you don't want the 3D effect */
@@ -155,7 +223,6 @@ p, li
   width: 650px;
   height: 380px;
   perspective: 1000px; /* Remove this if you don't want the 3D effect */
-  padding-right: 4em !important;
 
   h2
   {
@@ -192,7 +259,9 @@ li
 }
 
 /* Do an horizontal flip when you move the mouse over the flip box container */
-.flip-card:hover .flip-card-inner {
+.flip-card:hover .flip-card-inner, 
+.flip-card2:hover .flip-card-inner, 
+.flip-card3:hover .flip-card-inner{
   transform: rotateY(180deg);
 }
 
@@ -211,7 +280,7 @@ li
   background-color: var(--li_red);
   color: var(--white);
   border-radius: 15px;
-  border: 3px solid var(--li_blue);
+  border: 5px solid var(--li_blue);
 }
 
 /* Style the back side */
@@ -220,7 +289,7 @@ li
   color: white;
   transform: rotateY(180deg);
   border-radius: 15px;
-  border: 3px solid var(--li_red);
+  border: 5px solid var(--li_red);
 }
 
 #puente1
@@ -300,6 +369,127 @@ li
   text-align: center;
 
 }
+/******************* Encuentro 3 *************************/
+#enc3grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 100px, 1fr, 1fr, 1fr, 1fr, 1fr, 1fr, 1fr, 1fr, 1fr;
+  gap: 2em;
+  margin-bottom: 10em;
+  margin-top: 1.5em;
+}
+
+#grid-row1{
+  grid-row: 1;
+  grid-column: 1 / span 2;
+  text-align: center;
+}
+
+#grid-row2-col1
+{
+  grid-row: 2;
+  grid-column: 1;
+  margin: auto;
+}
+
+#gridConcho{
+  width:600px;
+  height: 400px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+#grid-row2-col2{
+  grid-row: 2;
+  grid-column: 2;
+  margin: auto;
+}
+#gridComun{
+  width:600px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+#grid-row3-col1{
+  margin-left: 3.2em;
+}
+
+#grid-row3-col2{
+  margin-left: 3.2em;
+}
+
+details > summary {
+  color: var(--white);
+  cursor: pointer;
+  font-size: 150%;
+}
+
+details > p {
+  color: var(--white);
+}
+
+#grid-row4{
+  grid-row: 4;
+  grid-column: 1 / span 2;
+  text-align: center;
+  margin-top: 4em;
+}
+
+#grid-row5-col1{
+  grid-column: 1;
+  grid-row: 5 / span 3;
+  margin: auto;
+}
+
+#grid-row5-col2{
+  grid-column: 2;
+  grid-row: 5 /span 3;
+}
+
+#closeUpConcho{
+  width:600px;
+  border-radius: 10px;
+}
+
+#grid-row8{
+  grid-row: 8;
+  grid-column: 1 / span 2;
+  text-align: center;
+  margin-top: 4em;
+}
+
+#grid-row9-col1{
+  grid-row: 9;
+  grid-column: 1;
+  margin: auto;
+}
+#gridConcho2{
+  width:600px;
+  height: 400px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+#grid-row9-col2{
+  grid-row: 9;
+  grid-column: 2;
+  margin: auto;
+}
+#gridComun2{
+  width:600px;
+  margin: auto;
+  border-radius: 10px;
+}
+#grid-row10-col1{
+  grid-row: 10;
+  grid-column: 1;
+  margin-left: 3em;
+}
+#grid-row10-col2{
+  grid-row: 10;
+  grid-column: 2;
+  margin-left: 3em;
+}
 
 /******************* Encuentro 5 *************************/
 .fh5coo-featured-menu .fh5coo-heading, #fh5co-gallery .fh5coo-heading, #fh5co-reservation-form .fh5coo-heading {
@@ -356,7 +546,33 @@ li
 }
 /********************************************/
 
-/*************** Encuentro 8 *************************/
+/*************** Encuentro 8 & 9 *************************/
+
+.flip-card2 {
+  background-color: transparent;
+  width: 650px;
+  height: 380px;
+  perspective: 1000px; /* Remove this if you don't want the 3D effect */
+}
+
+.flip-card-front2, .flip-card-front3
+{
+  background-color: var(--li_red);
+  color: var(--white);
+  border-radius: 15px;
+  border: 3px solid var(--li_blue);
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+  
+  p{
+  margin-top: 18% !important;
+  font-size: 180% !important;
+  }
+}
+
 .grid_enc8
 {
   display: grid;
@@ -369,13 +585,123 @@ li
   padding: 20px;
   text-align: center;
   border-radius: 8px;
+  margin: auto;
+  
+  p
+  {
+    margin: 1em;
+  }
 }
 
-#tarjeta1_enc8
+#tarjeta1_enc8, #tarjeta1_enc9
 {
   color: var(--white) !important;
 }
 
+#enc8
+{
+  margin-left: 6em;
+  margin-right: 6em;
+
+  p
+  {
+    font-size: 130% !important;
+  }
+  h2
+  {
+    font-size: 200%;
+    color: var(--white) !important;
+    margin-bottom: 1.5em;
+  }
+  #small_8
+  {
+     font-size: 110% !important;
+  }
+}
+
+#enc8_2, #enc9_2
+{
+  
+
+  h2, h3
+  {
+    color: var(--white) !important;
+  }
+
+  h3
+  {
+    text-align: center;
+  }
+}
+
+#prog_recu
+{
+  text-align: center;
+  margin-top: 3em;
+}
+
+#enc9
+{
+  margin-top: 6em;
+  margin-left: 6em;
+  margin-right: 6em;
+
+  p
+  {
+    font-size: 130% !important;
+  }
+  h2
+  {
+    font-size: 200%;
+    color: var(--white) !important;
+    margin-bottom: 2em;
+    text-align: center;
+    margin-top: 3em;
+  }
+}
+
+
+.grid_enc9
+{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 16px;
+  margin-right: 2%;
+}
+
+.grid-item9 {
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  margin: auto;
+  
+  p
+  {
+    margin: 1em;
+  }
+}
+
+.flip-card3 {
+  background-color: transparent;
+  width: 450px;
+  height: 520px;
+  perspective: 1000px; /* Remove this if you don't want the 3D effect */
+}
+
+#flip_card_img
+{
+  width: 90%;
+}
+
+.flip-card-front3
+{
+  p
+  {
+    margin-top: 40% !important;
+    font-weight: bold;
+  }
+}
 
 
 /********************************************/
@@ -1061,7 +1387,7 @@ h1, h2, h3, h4, h5, h6, figure {
 #fh5co-footer {
   padding: 7em 0;
   clear: both;
-  background-image: linear-gradient(var(--brown), var(--encuentro1_crema),var(--encuentro1_crema), var(--encuentro1_crema));
+  background-image: linear-gradient(var(--brown), var(--encuentro1_crema),var(--encuentro1_crema), var(--encuentro1_crema), var(--brown));
   border-top: 4px solid var(--white);
 }
 @media screen and (max-width: 768px) {
