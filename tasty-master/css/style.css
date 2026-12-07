@@ -321,7 +321,9 @@ li
   }
 }
 /******************* Encuentro 2 *************************/
-
+#background_2{
+  background-color: var(--green2);
+}
 #enc2
 {
   margin-left: 5em;
@@ -341,7 +343,7 @@ li
   width: 700px;
   height: auto;
   border-radius: 10px;
-  border: 4px solid var(--white);
+  border: 4px solid var(--brown);
 }
 #realConcho{
   color: var(--white);
@@ -421,21 +423,23 @@ li
 }
 
 #grid-row3-col1{
-  margin-left: 3.2em;
+  padding-left: 3.5em;
 }
 
 #grid-row3-col2{
-  margin-left: 3.2em;
+  padding-left: 3.8em;
 }
 
 details > summary {
   color: var(--white);
   cursor: pointer;
   font-size: 150%;
+  padding-left: 2em;
 }
 
 details > p {
   color: var(--white);
+  padding-left: 2em;
 }
 
 #grid-row4{
@@ -499,6 +503,10 @@ details > p {
   grid-row: 10;
   grid-column: 2;
   margin-left: 3em;
+}
+
+.enc3-ul{
+  padding-left: 5em;
 }
 
 .margin_enc3
