@@ -661,6 +661,96 @@
   }
   
   /******************* Encuentro 5 *************************/
+  
+  .grid_enc5
+  {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 16px;
+    padding-bottom: 5em;
+    margin-left: 1em;
+    margin-right: 2.5em;
+  }
+  
+  .grid-item5_1 {
+    border-radius: 30px;
+    padding: 20px;
+    grid-column: 1 / span 4;
+    grid-row: 1;
+    margin-top: 2em;
+    border-radius: 8px;
+    margin: auto;
+
+  }
+
+  .grid-item5_2 {
+    border-radius: 30px;
+    padding: 5px;
+    grid-column: 1;
+    grid-row: 2;
+    text-align: center;
+    border-radius: 8px;
+    margin: auto;
+
+    img
+    {
+      width: 80%;
+      height: 254px;
+      margin:auto;
+      margin-top: 2.5em;
+    }
+  }
+  .grid-item5_3 {
+    border-radius: 30px;
+    padding: 5px;
+    grid-column: 2;
+    grid-row: 2;
+    text-align: center;
+    border-radius: 8px;
+    margin: auto;
+
+    img
+    {
+      width: 80%;
+      height: 250px;
+      margin:auto;
+    }
+  }
+  .grid-item5_4 {
+    border-radius: 30px;
+    padding: 5px;
+    grid-column: 3;
+    grid-row: 2;
+    text-align: center;
+    border-radius: 8px;
+    margin: auto;
+    img
+    {
+      width: 80%;
+      height: 255px;
+      margin:auto;
+      margin-top: .3em;
+    }
+  }
+
+  .grid-item5_5 {
+    border-radius: 30px;
+    padding: 5px;
+    grid-column: 4;
+    grid-row: 2;
+    text-align: center;
+    border-radius: 8px;
+    margin: auto;
+
+    img
+    {
+      width: 80%;
+      height: 250px;
+      margin:auto;
+    }
+  }
+  
   #background_5{
     background-image: linear-gradient(to bottom, var(--encuentro1_crema), var(--brown));
     padding-bottom: 75px;
@@ -1181,7 +1271,6 @@
 
   #transicion10{
     margin-top: 3em;
-    margin-bottom: 5em;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -1220,7 +1309,7 @@
 #footer_background
 {
   background-color: var(--black);
-  padding-top: 5em;
+  padding-top: 2em;
   clear: both;
   border-top: 4px solid var(--white);
 }
@@ -1237,7 +1326,6 @@
   grid-template-columns: 1fr;
   grid-template-rows: repeat(2, 1fr);;
   gap: 16px;
-  margin-right: 2%;
 }
 
 
@@ -1716,6 +1804,11 @@
     }
   }
   
+  #fh5co-gallery
+  {
+    border-top: 4px solid var(--white);
+  }
+
   #fh5co-featured-menu .fh5co-heading, #fh5co-gallery .fh5co-heading, #fh5co-reservation-form .fh5co-heading {
     margin-bottom: 170px;
   }
@@ -2087,7 +2180,7 @@
     position: absolute;
     content: " ";
     width: 2px;
-    background: #434343;
+    background: #eaa927;
     left: 50%;
     margin-left: 0px;
   }
@@ -2113,10 +2206,10 @@
     text-transform: uppercase;
     letter-spacing: 5px;
     font-weight: bold;
-    color: #fff;
+    color: #110f0f;
     position: relative;
     z-index: 99;
-    background: #434343;
+    background: #eaa927;
     -webkit-border-radius: 4px;
     -moz-border-radius: 4px;
     -ms-border-radius: 4px;
@@ -2175,8 +2268,6 @@
   }
   #fh5co-timeline .timeline > li > .timeline-badge {
     color: #fff;
-    width: 44px;
-    height: 44px;
     line-height: 50px;
     font-size: 1.4em;
     text-align: center;
@@ -2184,7 +2275,6 @@
     top: 40px;
     left: 50%;
     margin-left: -21px;
-    background-color: #ea272d;
     z-index: 100;
     display: table;
     -webkit-border-radius: 50%;
